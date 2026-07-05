@@ -10,7 +10,7 @@
 
 ## 🧑‍💻 About Me
 
-* 🎓 Passionate about **DevOps, Cloud Infrastructure, and Cybersecurity**
+* 🎓 Passionate about **DevOps, Cloud Infrastructure, Linux and Cybersecurity**
 * ⚙️ Love building **scalable systems, CI/CD pipelines, and automation tools**
 * 🌐 Experienced in **DevOps & Cloud, and Networking & Security**
 * 📍 Based in West Bengal, India
