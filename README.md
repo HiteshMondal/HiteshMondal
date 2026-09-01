@@ -19,21 +19,22 @@
 
 ## 🛠️ Tech Stack
 
-### 💻 Programming & Scripting
+### 💻 Languages
 
-`Python` `JavaScript` `TypeScript` `SQL` `Bash/Shell`
+`Python` `Bash/Shell` `SQL`
 
 ### ⚙️ DevOps & Cloud
 
 `Docker` `Kubernetes` `Terraform` `Argo CD`
 `AWS (VPC, EKS, RDS)` `Linux`
 `GitHub Actions` `Jenkins` `GitLab CI/CD`
+`GitOps` `Prometheus` `Grafana`
 
-### 🔐 Networking & Security
+### 💻 Core Computer Science
 
-`Networking Fundamentals`
-`System Hardening`
-`Network Monitoring & Analysis`
+`Data Structures & Algorithms (DSA)`
+`Object-Oriented Programming` `Database Management Systems (DBMS)`
+`Computer Networks` `Cybersecurity` `System Design Fundamentals`
 
 ---
 
