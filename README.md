@@ -10,10 +10,8 @@
 
 ## 🧑‍💻 About Me
 
-* 🎓 Passionate about **DevOps, Cloud Infrastructure, Linux and Cybersecurity**
-* ⚙️ Love building **scalable systems, CI/CD pipelines, and automation tools**
-* 🌐 Experienced in **DevOps & Cloud, and Networking & Security**
-* 📍 Based in West Bengal, India
+* 🎓 Passionate about **Software Engineering, DevOps, Cloud Infrastructure, Linux, Backend and Cybersecurity**
+* 📍 Based in Hyderabad, Telangana, India
 
 ---
 
@@ -23,18 +21,17 @@
 
 `Python` `Bash/Shell` `SQL`
 
-### ⚙️ DevOps & Cloud
+### ⚙️ Tools
 
-`Docker` `Kubernetes` `Terraform` `Argo CD`
-`AWS (VPC, EKS, RDS)` `Linux`
-`GitHub Actions` `Jenkins` `GitLab CI/CD`
-`GitOps` `Prometheus` `Grafana`
+`AWS (EC2, VPC, EKS, RDS)` `Azure` `Linux` `Docker` `Kubernetes` `Terraform` 
+`Argo CD` `GitHub Actions` `Jenkins` `GitLab CI/CD` `GitOps`
+`FastAPI` `Redis` `MongoDB` 
 
 ### 💻 Core Computer Science
 
 `Data Structures & Algorithms (DSA)`
 `Object-Oriented Programming` `Database Management Systems (DBMS)`
-`Computer Networks` `Cybersecurity` `System Design Fundamentals`
+`Computer Networks` `System Design`
 
 ---
 
